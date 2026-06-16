@@ -1,0 +1,51 @@
+﻿# Flutter/Dart
+.dart_tool/
+build/
+coverage/
+*.log
+
+# Generated files
+*.g.dart
+*.freezed.dart
+
+# Android/iOS/macOS/Linux/Windows build outputs
+android/.gradle/
+android/.idea/
+android/local.properties
+android/build/
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Runner.xcworkspace/
+macos/Flutter/Flutter.framework
+macos/Flutter/Flutter.podspec
+macos/Pods/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+/tmp/
+*.test
+
+# Env/secrets
+.env
+.env.*
+*.pem
+*.key
+*.cer
+*.p12
+*.pfx
+config/*.json
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
